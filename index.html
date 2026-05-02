@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrenamiento Compacto: y = 2x + 6</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+       
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="control-panel">
+            <h1>IA en Tiempo Real</h1>
+            <div class="formula">Aprender: y = 2x + 6</div>
+            
+            <div id="statusBox" class="status training">
+                ⏳ Épocas: 0 / 350
+            </div>
+
+            <div class="prediction-section">
+                <label for="inputX">Calcular Y para X:</label>
+                <input type="number" id="inputX" placeholder="Ej: 10" disabled>
+                <button id="btnPredict" disabled>Calcular</button>
+                <div id="resultado" class="result"></div>
+            </div>
+        </div>
+
+        <div class="chart-panel">
+            <h2>Evolución del Error</h2>
+            <div class="chart-container">
+                <canvas id="lossChart"></canvas>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
